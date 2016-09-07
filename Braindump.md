@@ -28,3 +28,5 @@ Useful Bits
 - https://attheapiary.wordpress.com/
 - http://www.talkingwithbees.com/beekeeping-how-to-guides
 
+Thought
+- Could create a zooniverse project to help people share this data / glean insights from it?  https://www.zooniverse.org/lab - need to read up on that a bit more...
